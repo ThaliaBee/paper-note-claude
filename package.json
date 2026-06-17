@@ -1,0 +1,26 @@
+{
+  "name": "paper-note-claude",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate structured reading notes for AI papers",
+  "bin": {
+    "paper-note-claude": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "commands/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "slash-command",
+    "paper",
+    "research",
+    "notes",
+    "ai"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
